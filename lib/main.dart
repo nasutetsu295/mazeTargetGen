@@ -97,7 +97,7 @@ class _VictimGenPageState extends State<VictimGenPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text("Victim Generator Pro"), backgroundColor: Colors.blueGrey),
+      appBar: AppBar(title: const Text("Victim maker"), backgroundColor: Colors.blueGrey),
       body: Row(
         children: [
           // 左側：ターゲット表示とステータス
@@ -125,13 +125,13 @@ class _VictimGenPageState extends State<VictimGenPage> {
                     ),
                   ),
                   const SizedBox(height: 30),
-                  Text("Total：$totalSum", style: const TextStyle(fontSize: 40, fontWeight: FontWeight.bold)),
+                  Text("Total：$totalSum", style: const TextStyle(fontSize: 40, fontWeight: FontWeight.bold,fontFamily: 'Courier',)),
                   Text(
                     returnVictimStatus(totalSum),
                     style: TextStyle(
                       fontSize: 22, 
                       fontWeight: FontWeight.bold, 
-                      color: (totalSum >= 0 && totalSum <= 2) ? Colors.blueGrey : Colors.redAccent
+                      color: (totalSum >= 0 && totalSum <= 2) ? Colors.blueGrey : Colors.redAccent,fontFamily: 'Courier'
                     )
                   ),
                   const SizedBox(height: 40),
@@ -152,7 +152,7 @@ class _VictimGenPageState extends State<VictimGenPage> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text("Color specifications", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+                  const Text("Color specifications", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16,fontFamily: 'Courier')),
                   const SizedBox(height: 10),
                   ...List.generate(5, (index) => Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -166,7 +166,7 @@ class _VictimGenPageState extends State<VictimGenPage> {
                     ],
                   )),
                   const Divider(height: 40),
-                  const Text("Target value", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16)),
+                  const Text("Target value", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16,fontFamily: 'Courier')),
                   const SizedBox(height: 10),
                   Row(
                     children: [
